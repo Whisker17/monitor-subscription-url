@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://github.com/ethereum/go-ethereum",
+    "tags": ["blockchain", "l1"],
+    "notes": "Ethereum official Go implementation"
+  },
+  {
+    "url": "https://github.com/optimism/optimism",
+    "tags": ["blockchain", "l2"],
+    "notes": "Optimism monorepo"
+  },
+  {
+    "url": "https://github.com/succinctlabs/op-succinct",
+    "tags": ["blockchain", "l2", "zk"],
+    "notes": "ZK proving for OP Stack rollups using SP1"
+  }
+]
